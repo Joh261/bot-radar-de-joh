@@ -1,18 +1,6 @@
 {
   "historique": [
     {
-      "cle": "CDG-RUN-619",
-      "route": "CDG-RUN",
-      "prix": 619,
-      "date_alerte": "2026-10-08T17:57:04.789726+02:00"
-    },
-    {
-      "cle": "ORY-RUN-553",
-      "route": "ORY-RUN",
-      "prix": 553,
-      "date_alerte": "2026-10-08T17:57:05.474958+02:00"
-    },
-    {
       "cle": "CDG-RUN-603",
       "route": "CDG-RUN",
       "prix": 603,
@@ -299,6 +287,18 @@
       "route": "CDG-SEZ",
       "prix": 604,
       "date_alerte": "2026-11-28T14:48:11.131831+01:00"
+    },
+    {
+      "cle": "CDG-SEZ-590",
+      "route": "CDG-SEZ",
+      "prix": 590,
+      "date_alerte": "2026-11-29T11:51:14.961722+01:00"
+    },
+    {
+      "cle": "ORY-RUN-503",
+      "route": "ORY-RUN",
+      "prix": 503,
+      "date_alerte": "2026-11-29T11:51:16.489081+01:00"
     }
   ]
 }
