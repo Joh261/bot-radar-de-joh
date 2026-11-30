@@ -1,54 +1,6 @@
 {
   "historique": [
     {
-      "cle": "ORY-VCE-54",
-      "route": "ORY-VCE",
-      "prix": 54,
-      "date_alerte": "2026-09-12T04:53:04.179023+02:00"
-    },
-    {
-      "cle": "ORY-IBZ-60",
-      "route": "ORY-IBZ",
-      "prix": 60,
-      "date_alerte": "2026-09-12T04:53:04.687605+02:00"
-    },
-    {
-      "cle": "CDG-MIL-36",
-      "route": "CDG-MIL",
-      "prix": 36,
-      "date_alerte": "2026-09-16T11:54:38.016813+02:00"
-    },
-    {
-      "cle": "CDG-LON-59",
-      "route": "CDG-LON",
-      "prix": 59,
-      "date_alerte": "2026-09-16T11:54:38.548613+02:00"
-    },
-    {
-      "cle": "ORY-VCE-57",
-      "route": "ORY-VCE",
-      "prix": 57,
-      "date_alerte": "2026-09-16T17:55:40.660347+02:00"
-    },
-    {
-      "cle": "ORY-MIL-54",
-      "route": "ORY-MIL",
-      "prix": 54,
-      "date_alerte": "2026-09-16T22:53:56.774979+02:00"
-    },
-    {
-      "cle": "CDG-LON-56",
-      "route": "CDG-LON",
-      "prix": 56,
-      "date_alerte": "2026-09-17T17:54:02.070011+02:00"
-    },
-    {
-      "cle": "ORY-MIL-55",
-      "route": "ORY-MIL",
-      "prix": 55,
-      "date_alerte": "2026-09-18T04:53:18.009415+02:00"
-    },
-    {
       "cle": "ORY-VCE-58",
       "route": "ORY-VCE",
       "prix": 58,
@@ -299,6 +251,54 @@
       "route": "CDG-VCE",
       "prix": 58,
       "date_alerte": "2026-11-20T17:47:41.290173+01:00"
+    },
+    {
+      "cle": "CDG-LON-52",
+      "route": "CDG-LON",
+      "prix": 52,
+      "date_alerte": "2026-11-30T23:07:46.345020+01:00"
+    },
+    {
+      "cle": "CDG-VCE-49",
+      "route": "CDG-VCE",
+      "prix": 49,
+      "date_alerte": "2026-11-30T23:07:46.905838+01:00"
+    },
+    {
+      "cle": "ORY-ALC-54",
+      "route": "ORY-ALC",
+      "prix": 54,
+      "date_alerte": "2026-11-30T23:07:47.900562+01:00"
+    },
+    {
+      "cle": "ORY-BCN-46",
+      "route": "ORY-BCN",
+      "prix": 46,
+      "date_alerte": "2026-11-30T23:07:48.455776+01:00"
+    },
+    {
+      "cle": "ORY-BIO-60",
+      "route": "ORY-BIO",
+      "prix": 60,
+      "date_alerte": "2026-11-30T23:07:48.989906+01:00"
+    },
+    {
+      "cle": "ORY-IBZ-48",
+      "route": "ORY-IBZ",
+      "prix": 48,
+      "date_alerte": "2026-11-30T23:07:49.521838+01:00"
+    },
+    {
+      "cle": "ORY-MIL-44",
+      "route": "ORY-MIL",
+      "prix": 44,
+      "date_alerte": "2026-11-30T23:07:50.046072+01:00"
+    },
+    {
+      "cle": "ORY-PMI-39",
+      "route": "ORY-PMI",
+      "prix": 39,
+      "date_alerte": "2026-11-30T23:07:50.582968+01:00"
     }
   ]
 }
