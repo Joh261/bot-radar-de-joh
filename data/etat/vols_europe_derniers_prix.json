@@ -1,30 +1,6 @@
 {
   "historique": [
     {
-      "cle": "ORY-PMI-55",
-      "route": "ORY-PMI",
-      "prix": 55,
-      "date_alerte": "2026-10-07T08:50:49.033559+02:00"
-    },
-    {
-      "cle": "CDG-MIL-50",
-      "route": "CDG-MIL",
-      "prix": 50,
-      "date_alerte": "2026-10-08T14:55:26.307906+02:00"
-    },
-    {
-      "cle": "CDG-MIL-51",
-      "route": "CDG-MIL",
-      "prix": 51,
-      "date_alerte": "2026-10-08T22:47:15.898682+02:00"
-    },
-    {
-      "cle": "CDG-MIL-45",
-      "route": "CDG-MIL",
-      "prix": 45,
-      "date_alerte": "2026-10-09T04:57:45.355121+02:00"
-    },
-    {
       "cle": "CDG-LON-57",
       "route": "CDG-LON",
       "prix": 57,
@@ -299,6 +275,30 @@
       "route": "ORY-PMI",
       "prix": 50,
       "date_alerte": "2026-12-11T04:54:37.843638+01:00"
+    },
+    {
+      "cle": "CDG-MIL-53",
+      "route": "CDG-MIL",
+      "prix": 53,
+      "date_alerte": "2026-12-17T08:38:38.217013+01:00"
+    },
+    {
+      "cle": "ORY-BCN-58",
+      "route": "ORY-BCN",
+      "prix": 58,
+      "date_alerte": "2026-12-17T08:38:38.823438+01:00"
+    },
+    {
+      "cle": "ORY-MIL-48",
+      "route": "ORY-MIL",
+      "prix": 48,
+      "date_alerte": "2026-12-17T08:38:39.186785+01:00"
+    },
+    {
+      "cle": "ORY-PMI-53",
+      "route": "ORY-PMI",
+      "prix": 53,
+      "date_alerte": "2026-12-17T08:38:39.559160+01:00"
     }
   ]
 }
