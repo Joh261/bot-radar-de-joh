@@ -2,18 +2,6 @@
   "derniere_alerte": {},
   "historique": [
     {
-      "cle": "ORY-RUN-512",
-      "route": "ORY-RUN",
-      "prix": 512,
-      "date_alerte": "2026-10-01T08:49:59.931942+02:00"
-    },
-    {
-      "cle": "ORY-RUN-513",
-      "route": "ORY-RUN",
-      "prix": 513,
-      "date_alerte": "2026-10-01T14:08:46.163140+02:00"
-    },
-    {
       "cle": "ORY-RUN-517",
       "route": "ORY-RUN",
       "prix": 517,
@@ -300,6 +288,18 @@
       "route": "ORY-RUN",
       "prix": 511,
       "date_alerte": "2026-12-17T08:46:52.993271+01:00"
+    },
+    {
+      "cle": "CDG-RUN-629",
+      "route": "CDG-RUN",
+      "prix": 629,
+      "date_alerte": "2026-12-22T08:32:50.482725+01:00"
+    },
+    {
+      "cle": "ORY-RUN-538",
+      "route": "ORY-RUN",
+      "prix": 538,
+      "date_alerte": "2026-12-22T08:32:51.529897+01:00"
     }
   ]
 }
