@@ -1,12 +1,6 @@
 {
   "historique": [
     {
-      "cle": "CDG-RUN-573",
-      "route": "CDG-RUN",
-      "prix": 573,
-      "date_alerte": "2026-11-07T05:00:21.556863+01:00"
-    },
-    {
       "cle": "ORY-RUN-525",
       "route": "ORY-RUN",
       "prix": 525,
@@ -299,6 +293,12 @@
       "route": "CDG-SEZ",
       "prix": 564,
       "date_alerte": "2026-12-23T22:45:46.961640+01:00"
+    },
+    {
+      "cle": "CDG-SEZ-563",
+      "route": "CDG-SEZ",
+      "prix": 563,
+      "date_alerte": "2026-12-25T08:59:02.927471+01:00"
     }
   ]
 }
