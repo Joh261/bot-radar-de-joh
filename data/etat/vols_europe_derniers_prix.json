@@ -1,18 +1,6 @@
 {
   "historique": [
     {
-      "cle": "CDG-LON-50",
-      "route": "CDG-LON",
-      "prix": 50,
-      "date_alerte": "2026-11-01T08:56:01.502820+01:00"
-    },
-    {
-      "cle": "CDG-MIL-55",
-      "route": "CDG-MIL",
-      "prix": 55,
-      "date_alerte": "2026-11-07T22:58:50.462600+01:00"
-    },
-    {
       "cle": "ORY-AGP-60",
       "route": "ORY-AGP",
       "prix": 60,
@@ -299,6 +287,18 @@
       "route": "ORY-CTA",
       "prix": 59,
       "date_alerte": "2026-12-25T08:40:40.331907+01:00"
+    },
+    {
+      "cle": "CDG-LON-59",
+      "route": "CDG-LON",
+      "prix": 59,
+      "date_alerte": "2026-12-26T14:47:06.155025+01:00"
+    },
+    {
+      "cle": "ORY-BCN-55",
+      "route": "ORY-BCN",
+      "prix": 55,
+      "date_alerte": "2026-12-26T14:47:06.992649+01:00"
     }
   ]
 }
